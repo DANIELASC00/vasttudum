@@ -1,0 +1,36 @@
+<VAST version="4.0" xmlns="http://www.iab.com/VAST">
+  <Ad id="001">
+    <InLine>
+      <AdSystem version="1.0">MeuServidorAds</AdSystem>
+      <AdTitle>Anúncio de Teste — Disney Logo Animation</AdTitle>
+      
+      <Impression><![CDATA[https://seuservidor.com/tracking/impression]]></Impression>
+      
+      <Creatives>
+        <Creative id="1" sequence="1">
+          <Linear>
+            <Duration>00:00:10</Duration>
+            <TrackingEvents>
+              <Tracking event="start"><![CDATA[https://seuservidor.com/tracking/start]]></Tracking>
+              <Tracking event="firstQuartile"><![CDATA[https://seuservidor.com/tracking/firstQuartile]]></Tracking>
+              <Tracking event="midpoint"><![CDATA[https://seuservidor.com/tracking/midpoint]]></Tracking>
+              <Tracking event="thirdQuartile"><![CDATA[https://seuservidor.com/tracking/thirdQuartile]]></Tracking>
+              <Tracking event="complete"><![CDATA[https://seuservidor.com/tracking/complete]]></Tracking>
+            </TrackingEvents>
+            <VideoClicks>
+              <ClickThrough><![CDATA[https://seudominio.com/pagina-do-anuncio]]></ClickThrough>
+              <ClickTracking><![CDATA[https://seuservidor.com/tracking/click]]></ClickTracking>
+            </VideoClicks>
+            
+            <MediaFiles>
+              <MediaFile delivery="progressive" type="video/mp4" width="1280" height="720" scalable="true" maintainAspectRatio="true">
+                https://tudumarquives.rf.gd/Disney%20%20New%20Logo%20Animation(360P).mp4
+              </MediaFile>
+            </MediaFiles>
+            
+          </Linear>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>
